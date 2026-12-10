@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "domaincraft",
+  "description": "Agent skills for DomainCraft: model domain.yaml, attach business logic through hooks, rename safely and bootstrap a project.",
+  "owner": {
+    "name": "DomainCraft",
+    "url": "https://github.com/DomainCraft"
+  },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "domaincraft",
+      "source": "./plugins/domaincraft",
+      "description": "Core, C#, TypeScript, React and Vue skills plus validate-first, hook-authoring, safe-rename and dc-init."
+    }
+  ]
+}
