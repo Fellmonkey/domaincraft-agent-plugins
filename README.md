@@ -19,7 +19,7 @@ The plugin ships eight skills in one install:
 ## Install — Claude Code
 
 ```bash
-claude plugin marketplace add DomainCraft/domaincraft-agent-plugins
+claude plugin marketplace add Fellmonkey/domaincraft-agent-plugins
 claude plugin install domaincraft@domaincraft
 ```
 
@@ -28,7 +28,7 @@ Skills are then invoked as `/domaincraft:<skill>`, e.g. `/domaincraft:dc-init`.
 ## Install — Cursor, Codex, Gemini, OpenCode, and 75+ other agents
 
 ```bash
-npx skills add DomainCraft/domaincraft-agent-plugins
+npx skills add Fellmonkey/domaincraft-agent-plugins
 ```
 
 The CLI discovers the skills through `skills.sh.json` and installs them into the current project. Add `-g` for user-wide installation. Requires Node.js 22.20+.
